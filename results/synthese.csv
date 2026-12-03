@@ -1,0 +1,5 @@
+methode,precision,precision_equilibree,ecart_type_graines,auc_macro,gauche_droite,parametres,temps_s,energie_Wh
+reg_logistique,0.7525,0.7784,0.0,0.9638,0.2299,30195.0,31.4804,0.4847
+cnn2d_coupe,0.6475,0.6718,0.02,0.955,0.7497,29867.0,5.6328,0.0996
+cnn25d,0.8601,0.8814,0.0092,0.9895,0.4292,33755.0,3.8237,0.084
+cnn3d,0.912,0.9166,0.0284,0.9957,0.4908,88907.0,26.655,0.7358
